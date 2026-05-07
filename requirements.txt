@@ -1,0 +1,4 @@
+nba_api>=1.2.1
+pandas>=2.0
+numpy>=1.24
+tqdm>=4.66
